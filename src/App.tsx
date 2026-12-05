@@ -8,21 +8,21 @@ const projects = [
     description:
       "A coding platform for practicing programming problems, managing submissions and tracking problem-solving progress.",
     stack: ["Django", "React", "PostgreSQL", "Docker"],
-    link: "https://github.com/",
+    link: "https://github.com/patangeamit/algostar",
   },
   {
-    name: "LiveInsight",
+    name: "Container-engine",
     description:
-      "Real-time CCTV streaming and video analytics platform using WebRTC and computer vision.",
+      "A container orchestration engine, designed for managing and deploying containerized applications.",
     stack: ["Python", "Django", "React", "WebRTC", "CUDA"],
-    link: "https://github.com/",
+    link: "https://github.com/patangeamit/container-engine",
   },
   {
-    name: "YaaCloud",
+    name: "LLMGraph",
     description:
-      "A cloud management platform with a Django backend, Proxmox integration and a React console.",
+      "LLM knowledge graph using React Flow, enabling users to expand concepts dynamically by submitting queries and generating connected nodes and edges.",
     stack: ["Django", "React", "Proxmox", "Linux"],
-    link: "https://github.com/",
+    link: "https://github.com/patangeamit/llmgraph",
   },
 ];
 

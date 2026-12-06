@@ -98,6 +98,7 @@ function App() {
           </div>
         </section>
 
+
         <section className="section" id="about">
           <div className="section-heading">
             <span>01</span>
@@ -119,9 +120,22 @@ function App() {
           </div>
         </section>
 
-        <section className="section" id="projects">
+        <section className="section" id="technologies">
           <div className="section-heading">
             <span>02</span>
+            <h2>Technologies</h2>
+          </div>
+
+          <div className="tech-list">
+            {technologies.map((tech) => (
+              <span key={tech}>{tech}</span>
+            ))}
+          </div>
+        </section>
+
+        <section className="section" id="projects">
+          <div className="section-heading">
+            <span>03</span>
             <h2>Selected projects</h2>
           </div>
 
@@ -150,7 +164,7 @@ function App() {
 
         <section className="section" id="experience">
           <div className="section-heading">
-            <span>03</span>
+            <span>04</span>
             <h2>Experience</h2>
           </div>
 
@@ -162,19 +176,6 @@ function App() {
               </div>
               <span className="muted">Present</span>
             </div>
-          </div>
-        </section>
-
-        <section className="section" id="technologies">
-          <div className="section-heading">
-            <span>04</span>
-            <h2>Technologies</h2>
-          </div>
-
-          <div className="tech-list">
-            {technologies.map((tech) => (
-              <span key={tech}>{tech}</span>
-            ))}
           </div>
         </section>
 
